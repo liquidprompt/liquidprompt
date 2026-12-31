@@ -1672,6 +1672,9 @@ _lp_substitute() { # string pairs_array
 
 __lp_get_unique_directory() {
     local directory="${1##*/}" root="${1%/*}"
+    if [[ "${root:0:1}" == "~" ]]; then
+        root="${HOME}${root:1}"
+    fi
     local -a matching
     local -i i
     for (( i=1; i < ${#directory}; i++ )); do
@@ -1682,6 +1685,7 @@ __lp_get_unique_directory() {
         fi
     done
 
+    unset lp_unique_directory
     return 1
 }
 

@@ -4,7 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.3.0-rc.1] - 2026-06-11
+## [2.3.1] - 2026-12-31
+### Fixed
+- **bash**: Path shortening to unique path sometimes shortening too far ([beaab48])
+- **zsh**: Path formatting not shortening path ([#876])
+
+## [2.3.0] - 2026-07-05
 ### Added
 - **config**: Add generated example config file to release tarball ([#842])
 - **contrib**: Add Vim assets for displaying colors in theme files ([#835],
@@ -709,8 +714,9 @@ for help.
 
 ## [1.0] - 2012-08-10 - nojhan
 
-[Unreleased]: https://github.com/liquidprompt/liquidprompt/compare/v2.3.0-rc.1...master
-[2.3.0-rc.1]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.3.0-rc.1
+[Unreleased]: https://github.com/liquidprompt/liquidprompt/compare/v2.3.1...master
+[2.3.1]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.3.1
+[2.3.0]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.3.0
 [2.2.1]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.2.1
 [2.2.0]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.2.0
 [2.1.2]: https://github.com/liquidprompt/liquidprompt/releases/tag/v2.1.2
@@ -986,6 +992,7 @@ for help.
 [#858]: https://github.com/liquidprompt/liquidprompt/pull/858
 [#862]: https://github.com/liquidprompt/liquidprompt/pull/862
 [#864]: https://github.com/liquidprompt/liquidprompt/pull/864
+[#876]: https://github.com/liquidprompt/liquidprompt/issues/876
 
 [0200b99]: https://github.com/liquidprompt/liquidprompt/commit/0200b99ebd8485ba8ba2c91da7703e87c40ec15d
 [0234a58]: https://github.com/liquidprompt/liquidprompt/commit/0234a581d023fb6c40e5339f6dcbd619a33b4553
@@ -1145,6 +1152,7 @@ for help.
 [bc120d5]: https://github.com/liquidprompt/liquidprompt/commit/bc120d50c265ece6158317ddea0488919e0747dd
 [bcefaf3]: https://github.com/liquidprompt/liquidprompt/commit/bcefaf32e9e301e13706fc5c39de814c1a2630aa
 [bd0f5f8]: https://github.com/liquidprompt/liquidprompt/commit/bd0f5f81c9037924618a8c199222cde4db7d49f3
+[beaab48]: https://github.com/liquidprompt/liquidprompt/commit/beaab480c9b217f0f4173a2ea6480a0cb917f47c
 [bf2b9c6]: https://github.com/liquidprompt/liquidprompt/commit/bf2b9c60a788c32f38078f580b79ba80540d3bdf
 [c0e74b8]: https://github.com/liquidprompt/liquidprompt/commit/c0e74b8953db777e1ae84fa5faa3620af5247511
 [c3d4970]: https://github.com/liquidprompt/liquidprompt/commit/c3d49708e598a79eca50caa0f96fca6230ce204e
